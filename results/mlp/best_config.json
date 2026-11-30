@@ -1,0 +1,17 @@
+{
+  "feature_set": "all_features",
+  "removed_groups": [],
+  "hidden_layer_sizes": [
+    64
+  ],
+  "alpha": 0.1,
+  "learning_rate_init": 0.001,
+  "max_iter": 800,
+  "random_state": 42,
+  "cv_mean_accuracy": 0.9193089430894309,
+  "cv_mean_macro_f1": 0.9195108862151784,
+  "cv_std_accuracy": 0.025431694828645605,
+  "n_features": 112,
+  "n_configs_searched": 96,
+  "quick_mode": false
+}
